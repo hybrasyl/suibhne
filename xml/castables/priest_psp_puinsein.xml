@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="4" Icon="35" Book="PrimarySpell" Element="None" Class="Priest" Cooldown="0" Reflectable="false">
+  <Name>puinsein</Name>
+  <Descriptions>
+    <Description Class="Priest">Poison</Description>
+  </Descriptions>
+  <Categories>
+    <Category>Spell</Category>
+    <Category>Poison</Category>
+    <Category>MonPriest</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="160"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="Target" MaxTargets="1" Flags="Hostile Pvp">
+    </Intent>
+  </Intents>
+  <MaxLevel Monk="60" Warrior="40" Peasant="20" Wizard="70" Priest="100" Rogue="60"/>
+  <Requirements>
+    <Requirement Class="Priest">
+      <Level Min="32" Max="99"/>
+      <Gold>2170</Gold>
+      <Physical Str="10" Int="20" Wis="20" Con="15" Dex="16"/>
+      <Items>
+        <Item Quantity="1">Scorpion Sting</Item>
+        <Item Quantity="1">Wolf Lock</Item>
+      </Items>
+      <Prerequisites>
+        <Prerequisite Level="20">beag puinsein</Prerequisite>
+      </Prerequisites>
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Animations>
+      <OnCast>
+        <Player>
+          <Motion Class="Peasant" Id="6" Speed="40"/>
+          <Motion Class="Warrior" Id="6" Speed="40"/>
+          <Motion Class="Wizard" Id="136" Speed="20"/>
+          <Motion Class="Priest" Id="128" Speed="20"/>
+          <Motion Class="Rogue" Id="6" Speed="40"/>
+          <Motion Class="Monk" Id="6" Speed="40"/>
+        </Player>
+      </OnCast>
+    </Animations>
+    <Statuses>
+      <Add Duration="40" Intensity="1">Puinsein</Add>
+    </Statuses>
+  </Effects>
+  <Mastery Uses="750" Tiered="false"/>
+</Castable>

@@ -1,34 +1,34 @@
 <?xml version="1.0"?>
-<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="4" Icon="41" Book="PrimarySpell" Element="Fire" Class="Wizard" Cooldown="0" IsAssail="false" Reflectable="false">
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="4" Icon="41" Book="PrimarySpell" Element="Fire" Class="Wizard" Cooldown="0">
   <Name>mor srad</Name>
   <Descriptions>
-    <Description Class="Wizard">Attacks the enemy with stronger fire.</Description>
+    <Description Class="Wizard">Fire damage on a target</Description>
   </Descriptions>
   <Categories>
     <Category>Spell</Category>
-    <Category>Wizard</Category>
     <Category>Fire</Category>
+    <Category>ElementST</Category>
   </Categories>
   <CastCosts>
     <CastCost>
-      <Stat Mp="800"/>
+      <Stat Mp="200"/>
     </CastCost>
   </CastCosts>
   <Intents>
     <Intent UseType="Target" MaxTargets="1" Flags="Hostile Pvp">
     </Intent>
   </Intents>
-  <MaxLevel Monk="60" Warrior="30" Peasant="20" Wizard="100" Priest="80" Rogue="40"/>
+  <MaxLevel Monk="40" Warrior="40" Peasant="20" Wizard="100" Priest="60" Rogue="40"/>
   <Requirements>
     <Requirement Class="Wizard">
-      <Level Min="20" Max="99"/>
-      <Gold>12000</Gold>
-      <Physical Str="36" Int="14" Wis="8" Con="14" Dex="8"/>
+      <Level Min="30" Max="99"/>
+      <Gold>2325</Gold>
+      <Physical Str="18" Int="25" Wis="10" Con="10" Dex="10"/>
       <Items>
         <Item Quantity="1">Goblin Skull</Item>
       </Items>
       <Prerequisites>
-        <Prerequisite Level="60">srad</Prerequisite>
+        <Prerequisite Level="30">srad</Prerequisite>
       </Prerequisites>
     </Requirement>
   </Requirements>
@@ -46,10 +46,10 @@
         <Target Id="13" Speed="100"/>
       </OnCast>
     </Animations>
-    <Sound Id="155"/>
+    <Sound Id="79"/>
     <Damage Type="Elemental">
-      <Formula>(800*5) + ([RAND_5]*7)</Formula>
+      <Formula>(([SOURCEINT]*15)+([SOURCESTR]*15)+([SOURCEDMG]*40)+([RAND_100]*10))</Formula>
     </Damage>
   </Effects>
-  <Mastery Uses="30"/>
+  <Mastery Uses="750" Tiered="false"/>
 </Castable>
