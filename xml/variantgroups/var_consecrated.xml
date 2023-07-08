@@ -1,81 +1,105 @@
 <?xml version="1.0"?>
 <VariantGroup xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02">
-  <Name>Elemental</Name>
+  <Name>consecrated</Name>
   <Variant>
-    <Name>Fire</Name>
-    <Modifier>Fire</Modifier>
+    <Name>Fiosachd</Name>
+    <Modifier>Fiosachd</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="4"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Fire">
+      <StatModifiers BonusDex="1">
       </StatModifiers>
     </Properties>
   </Variant>
   <Variant>
-    <Name>Water</Name>
-    <Modifier>Water</Modifier>
+    <Name>Cail</Name>
+    <Modifier>Cail</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="5"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Water">
+      <StatModifiers BonusCon="1">
       </StatModifiers>
     </Properties>
   </Variant>
   <Variant>
-    <Name>Earth</Name>
-    <Modifier>Earth</Modifier>
+    <Name>Glioca</Name>
+    <Modifier>Glioca</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="5"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Earth">
+      <StatModifiers BonusWis="1">
       </StatModifiers>
     </Properties>
   </Variant>
   <Variant>
-    <Name>Wind</Name>
-    <Modifier>Wind</Modifier>
+    <Name>Ceannlaidir</Name>
+    <Modifier>Ceannlaidir</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="5"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Wind">
+      <StatModifiers BonusStr="1">
       </StatModifiers>
     </Properties>
   </Variant>
   <Variant>
-    <Name>Light</Name>
-    <Modifier>Light</Modifier>
+    <Name>Gramail</Name>
+    <Modifier>Gramail</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="5"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Light">
+      <StatModifiers BonusMr="0.01">
       </StatModifiers>
     </Properties>
   </Variant>
   <Variant>
-    <Name>Dark</Name>
-    <Modifier>Dark</Modifier>
+    <Name>Deoch</Name>
+    <Modifier>Deoch</Modifier>
     <Properties>
       <Flags>Depositable Vendorable Exchangeable</Flags>
       <Physical Value="3" Durability="1.5"/>
       <Restrictions>
-        <Level Min="2"/>
+        <Level Min="5"/>
       </Restrictions>
-      <StatModifiers DefensiveElementOverride="Dark">
+      <StatModifiers BonusRegen="1">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Sgrios</Name>
+    <Modifier>Sgrios</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.5" Value="3" Durability="4"/>
+      <Restrictions>
+        <Level Min="5"/>
+      </Restrictions>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Luathas</Name>
+    <Modifier>Luathas</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="5"/>
+      </Restrictions>
+      <StatModifiers BonusInt="1">
       </StatModifiers>
     </Properties>
   </Variant>
