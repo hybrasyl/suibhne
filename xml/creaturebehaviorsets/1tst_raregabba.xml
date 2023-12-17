@@ -40,4 +40,5 @@
     </CastingSet>
     </CastingSets>
   </Behavior>
+  <StatModifiers BaseHp="100000" BaseMp="100000" BaseStr="100"/>
 </BehaviorSet>
