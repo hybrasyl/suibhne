@@ -45,7 +45,7 @@
       <Simple>100</Simple>
     </Damage>
     <Statuses>
-      <Remove>StstRemSleep</Remove>
+      <Remove Quantity="1">TestAddSleep</Remove>
     </Statuses>
   </Effects>
 </Castable>
