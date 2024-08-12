@@ -2,7 +2,7 @@
 <Status xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Name="TestAddStun" Icon="16" Duration="1" Tick="1" RemoveOnDeath="false">
   <Categories>
     <Category>Test</Category>
-    <Category>Stun</Category>
+    <Category>Freeze</Category>
     <Category>Buff</Category>
   </Categories>
   <Effects>
