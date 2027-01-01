@@ -1,0 +1,121 @@
+<?xml version="1.0"?>
+<VariantGroup xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02">
+  <Name>element-def</Name>
+  <Variant>
+    <Name>Fire</Name>
+    <Modifier>Fire</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Fire">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Water</Name>
+    <Modifier>Water</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Water">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Earth</Name>
+    <Modifier>Earth</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Earth">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Wind</Name>
+    <Modifier>Wind</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Wind">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Light</Name>
+    <Modifier>Light</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Light">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Dark</Name>
+    <Modifier>Dark</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Dark">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Metal</Name>
+    <Modifier>Metal</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Metal">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Wood</Name>
+    <Modifier>Wood</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Wood">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Undead</Name>
+    <Modifier>Undead</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Value="3" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BaseDefensiveElement="Undead">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+</VariantGroup>

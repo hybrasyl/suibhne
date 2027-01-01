@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="2" Icon="43" Book="PrimarySpell" Elements="Wind" Class="Wizard">
+  <!--<Comment>Mileth Wizard</Comment>-->
+  <Name>athar</Name>
+  <Descriptions>
+    <Description Class="Wizard">Attacks the enemy with wind.</Description>
+  </Descriptions>
+  <Categories>
+    <Category>ElementST</Category>
+    <Category>Wind</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="200"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="Target" MaxTargets="1" Flags="Hostile Pvp">
+    </Intent>
+  </Intents>
+  <!--<MaxLevel Monk="100" Warrior="100" Peasant="100" Wizard="100" Priest="100" Rogue="100"/> -->
+  <Requirements>
+    <Requirement Class="Wizard">
+      <Level Min="4" Max="99"/>
+      <Gold>5000</Gold>
+      <Physical Str="3" Int="7" Wis="6" Con="3" Dex="20"/>
+      <Items>
+        <Item Quantity="1">Viper's Gland </Item>
+        <Item Quantity="1">Bat's Wing </Item>
+      </Items>
+      <!--
+      <Prerequisites>
+        <Prerequisite Level="30">beag athar</Prerequisite>
+      </Prerequisites>
+      -->
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Animations>
+      <OnCast>
+        <Player>
+          <Motion Class="Peasant" Id="6" Speed="40"/>
+          <Motion Class="Warrior" Id="6" Speed="40"/>
+          <Motion Class="Wizard" Id="136" Speed="20"/>
+          <Motion Class="Priest" Id="128" Speed="20"/>
+          <Motion Class="Rogue" Id="6" Speed="40"/>
+          <Motion Class="Monk" Id="6" Speed="40"/>
+        </Player>
+      </OnCast>
+    </Animations>
+    <Damage Type="Elemental">
+        <!-- Using old or no formula -->
+      <Formula>(SOURCEINT + SOURCEDEX) * 4</Formula>
+    </Damage>
+  </Effects>
+</Castable>

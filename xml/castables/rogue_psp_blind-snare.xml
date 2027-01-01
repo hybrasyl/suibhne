@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="2" Icon="17" Book="PrimarySpell" Elements="None" Class="Rogue">
+  <!--<Comment>Astrid Kobold</Comment>-->
+  <Name>Blind Snare</Name>
+  <Descriptions>
+    <Description Class="Rogue">Drops a trap that blinds the enemy that steps on it. Medium Duration</Description>
+  </Descriptions>
+  <Categories>
+    <Category>SpellRogueTrap</Category>
+    <Category>Blind</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="50"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="NoTarget" MaxTargets="1" Flags="Self">
+    </Intent>
+  </Intents>
+  <!--<MaxLevel Monk="100" Warrior="100" Peasant="100" Wizard="100" Priest="100" Rogue="100"/> -->
+  <Requirements>
+    <Requirement Class="Rogue">
+      <Level Min="7" Max="99"/>
+      <Gold>5000</Gold>
+      <Physical Str="10" Int="12" Wis="7" Con="4" Dex="15"/>
+      <Items>
+        <Item Quantity="2">Bat's Wing </Item>
+      </Items>
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Reactors>
+      <Reactor Script="TrapBlindSnare" RelativeX="0" RelativeY="0" Sprite="13051" Expiration="60" Uses="1" DisplayOwner="true" DisplayStatus="DetectTraps"/>
+    </Reactors>
+  </Effects>
+</Castable>

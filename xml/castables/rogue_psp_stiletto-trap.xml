@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="3" Icon="16" Book="PrimarySpell" Elements="None" Class="Rogue">
+  <!--<Comment>Mileth Rogue</Comment>-->
+  <Name>Stiletto Trap</Name>
+  <Descriptions>
+    <Description Class="Rogue">Drops a trap that damages the enemy that steps on it.</Description>
+  </Descriptions>
+  <Categories>
+    <Category>SpellRogueTrap</Category>
+    <Category>FlatHp</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="50"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="NoTarget" MaxTargets="1" Flags="Self">
+    </Intent>
+  </Intents>
+  <!--<MaxLevel Monk="100" Warrior="100" Peasant="100" Wizard="100" Priest="100" Rogue="100"/> -->
+  <Requirements>
+    <Requirement Class="Rogue">
+      <Level Min="2" Max="99"/>
+      <Physical Str="3" Int="5" Wis="3" Con="3" Dex="8"/>
+      <Items>
+        <Item Quantity="1">Good Snow Secret</Item>
+      </Items>
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Reactors>
+      <Reactor Script="TrapStiletto" RelativeX="0" RelativeY="0" Sprite="13051" Expiration="60" Uses="1" DisplayOwner="true" DisplayStatus="DetectTraps"/>
+    </Reactors>
+  </Effects>
+</Castable>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Id="637" X="100" Y="100" xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02">
+  <!-- Generic Name: Mine 19-1 -->
+  <Name>Mine 19-1</Name>
+  <Flags />
+  <Warps>
+    <!-- Stair tiles from the map files; which stair leads where comes from
+         the da-wizard route arrows. Arrival points are one step in from the
+         stair on the far side. -->
+    <Warp X="2" Y="80">
+      <MapTarget X="90" Y="2">Mine 18-1</MapTarget>
+    </Warp>
+    <Warp X="91" Y="1">
+      <MapTarget X="10" Y="42">Mine 20-1</MapTarget>
+    </Warp>
+  </Warps>
+  <Reactors />
+  <Npcs />
+  <Signs />
+</Map>

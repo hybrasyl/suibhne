@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<BehaviorSet xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Name="BasicAssPriest">
+  <!-- Comment: Base template for Priests -->
+  <!-- Index: 3 -->
+  <StatAlloc>Wis Wis Int Con Str Dex</StatAlloc>
+  <Castables Auto="false" SpellCategories="MonPriest">
+    <Castable>Assail</Castable>
+    <Castable>beag ioc</Castable>
+  </Castables>
+  <Behavior>
+    <CastingSets>
+      <CastingSet Type="Offense" Interval="20" TargetPriority="HighThreat" Categories="MonPriest" Random="true">
+      </CastingSet>
+      <CastingSet Type="Defense" Interval="45" TargetPriority="RandomAlly">
+        <Castable>beag ioc</Castable>
+      </CastingSet>
+      <CastingSet Type="Assail">
+      </CastingSet>
+    </CastingSets>
+  </Behavior>
+</BehaviorSet>

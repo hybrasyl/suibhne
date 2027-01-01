@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Map xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Id="275" X="40" Y="40" xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02">
+  <!-- Generic Name: Abel Dungeon 8-1 -->
+  <Name>Abel Dungeon 8-1</Name>
+  <Flags />
+  <Warps>
+    <Warp X="0" Y="6">
+      <MapTarget X="30" Y="17">Abel Dungeon 7-1</MapTarget>
+    </Warp>
+    <Warp X="22" Y="0">
+      <MapTarget X="11" Y="22">Abel Dungeon 7-2</MapTarget>
+    </Warp>
+    <Warp X="5" Y="36">
+      <MapTarget X="1" Y="33">Abel Dungeon 9-1</MapTarget>
+    </Warp>
+    <Warp X="30" Y="30">
+      <MapTarget X="11" Y="1">Abel Dungeon 9-2</MapTarget>
+    </Warp>
+  </Warps>
+  <Reactors />
+  <Npcs />
+  <Signs />
+</Map>

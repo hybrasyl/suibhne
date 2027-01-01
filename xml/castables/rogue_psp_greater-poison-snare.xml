@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="1" Icon="35" Book="PrimarySpell" Elements="None" Class="Rogue">
+  <!--<Comment>Pravat Goblin</Comment>-->
+  <Name>Greater Poison Snare</Name>
+  <Descriptions>
+    <Description Class="Rogue">Drops a trap that poisons the enemy that steps on it. Long Duration</Description>
+  </Descriptions>
+  <Categories>
+    <Category>SpellRogueTrap</Category>
+    <Category>Poison</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="25"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="NoTarget" MaxTargets="1" Flags="Self">
+    </Intent>
+  </Intents>
+  <!--<MaxLevel Monk="100" Warrior="100" Peasant="100" Wizard="100" Priest="100" Rogue="100"/> -->
+  <Requirements>
+    <Requirement Class="Rogue">
+      <Level Min="9" Max="99"/>
+      <Gold>12500</Gold>
+      <Physical Str="9" Int="9" Wis="7" Con="12" Dex="22"/>
+      <Items>
+        <Item Quantity="5">Centipede's Gland </Item>
+      </Items>
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Reactors>
+      <Reactor Script="TrapPoisonGreater" RelativeX="0" RelativeY="0" Sprite="13051" Expiration="60" Uses="1" DisplayOwner="true" DisplayStatus="DetectTraps"/>
+    </Reactors>
+  </Effects>
+</Castable>

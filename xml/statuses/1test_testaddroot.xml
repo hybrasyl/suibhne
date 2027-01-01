@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Status xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Name="TestAddRoot" Icon="13" Duration="1" Tick="1" RemoveOnDeath="false">
+  <Categories>
+    <Category>Test</Category>
+    <Category>Paralyze</Category>
+    <Category>Buff</Category>
+  </Categories>
+  <Effects>
+    <OnApply>
+      <Animations>
+        <Target Id="44" Speed="20"/>
+      </Animations>
+      <Sound Id="154"/>
+      <Messages>
+      </Messages>
+      <Conditions>
+        <Set>Root</Set>
+      </Conditions>
+    </OnApply>
+    <OnRemove>
+      <Conditions>
+        <Unset>Root</Unset>
+      </Conditions>
+    </OnRemove>
+    <OnExpire>
+      <Conditions>
+        <Unset>Root</Unset>
+      </Conditions>
+    </OnExpire>
+  </Effects>
+</Status>

@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<VariantGroup xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02">
+  <Name>tailored</Name>
+  <Variant>
+    <Name>Good</Name>
+    <Modifier>Good</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.8" Value="1.5" Durability="1.1"/>
+      <Restrictions>
+        <Level Min="1"/>
+      </Restrictions>
+      <StatModifiers BonusAc="-1">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Fine</Name>
+    <Modifier>Fine</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.7" Value="2" Durability="1.2"/>
+      <Restrictions>
+        <Level Min="2"/>
+      </Restrictions>
+      <StatModifiers BonusAc="-2">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Great</Name>
+    <Modifier>Great</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.6" Value="2.5" Durability="1.3"/>
+      <Restrictions>
+        <Level Min="3"/>
+      </Restrictions>
+      <StatModifiers BonusAc="-3">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Grand</Name>
+    <Modifier>Grand</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.5" Value="3" Durability="1.4"/>
+      <Restrictions>
+        <Level Min="4"/>
+      </Restrictions>
+      <StatModifiers BonusAc="-4">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+  <Variant>
+    <Name>Regal</Name>
+    <Modifier>Regal</Modifier>
+    <Properties>
+      <Flags>Depositable Vendorable Exchangeable</Flags>
+      <Physical Weight="0.4" Value="3.5" Durability="1.5"/>
+      <Restrictions>
+        <Level Min="5"/>
+      </Restrictions>
+      <StatModifiers BonusAc="-5">
+      </StatModifiers>
+    </Properties>
+  </Variant>
+</VariantGroup>

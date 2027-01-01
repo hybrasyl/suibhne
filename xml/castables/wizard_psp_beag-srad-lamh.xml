@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<Castable xmlns="http://www.hybrasyl.com/XML/Hybrasyl/2020-02" Lines="2" Icon="60" Book="PrimarySpell" Elements="Fire" Class="Wizard">
+  <!--<Comment>Mileth Wizard</Comment>-->
+  <Name>beag srad lamh</Name>
+  <Descriptions>
+    <Description Class="Wizard">Attacks all enemies with weak fire.</Description>
+  </Descriptions>
+  <Categories>
+    <Category>ElementMT</Category>
+    <Category>Fire</Category>
+  </Categories>
+  <CastCosts>
+    <CastCost>
+      <Stat Mp="60"/>
+    </CastCost>
+  </CastCosts>
+  <Intents>
+    <Intent UseType="NoTarget" MaxTargets="5" Flags="Hostile Pvp">
+      <Cross Radius="1" VisualEffect="AllTiles"/>
+    </Intent>
+  </Intents>
+  <!--<MaxLevel Monk="100" Warrior="100" Peasant="100" Wizard="100" Priest="100" Rogue="100"/> -->
+  <Requirements>
+    <Requirement Class="Wizard">
+      <Level Min="2" Max="99"/>
+      <Gold>1000</Gold>
+      <Physical Str="11" Int="5" Wis="3" Con="4" Dex="3"/>
+      <Items>
+        <Item Quantity="1">Centipede's Gland </Item>
+      </Items>
+      <!--
+      <Prerequisites>
+        <Prerequisite Level="10">beag srad</Prerequisite>
+      </Prerequisites>
+      -->
+    </Requirement>
+  </Requirements>
+  <Effects>
+    <Animations>
+      <OnCast>
+        <Player>
+          <Motion Class="Peasant" Id="6" Speed="40"/>
+          <Motion Class="Warrior" Id="6" Speed="40"/>
+          <Motion Class="Wizard" Id="136" Speed="20"/>
+          <Motion Class="Priest" Id="128" Speed="20"/>
+          <Motion Class="Rogue" Id="6" Speed="40"/>
+          <Motion Class="Monk" Id="6" Speed="40"/>
+        </Player>
+      </OnCast>
+    </Animations>
+    <Damage Type="Elemental">
+        <!-- Using old or no formula -->
+      <Formula>(SOURCEINT + SOURCESTR) * 1</Formula>
+    </Damage>
+  </Effects>
+</Castable>
